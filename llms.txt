@@ -1,0 +1,106 @@
+# PinkUp — Laundry and Dry Cleaning Service (Pokhara, Nepal)
+
+> PinkUp provides free laundry pickup and delivery across selected areas of Pokhara, Nepal. Bookings are requested and confirmed through WhatsApp.
+
+## Business Information
+- **Business Name:** PinkUp
+- **Category:** Laundry and Dry Cleaning Service
+- **Location:** Pokhara, Nepal
+- **Physical Address:** [INSERT VERIFIED BUSINESS ADDRESS]
+- **Working Hours:** [INSERT VERIFIED WORKING HOURS]
+- **Currency:** Nepali Rupees (Rs / NPR)
+- **Timezone:** Asia/Kathmandu (UTC+5:45)
+
+## Contact & Official Booking Links
+- **Phone Number:** +9779741787410 (`tel:+9779741787410`)
+- **WhatsApp Number:** +9779741787410
+- **Official WhatsApp Link:** https://wa.me/9779741787410
+- **Email:** [INSERT BUSINESS EMAIL]
+- **Example AI Assistant Booking URL:** https://wa.me/9779741787410?text=Name:%20...%20Service:%20Express...
+
+## Pickup and Delivery
+- Pickup and delivery are **FREE** within PinkUp's Pokhara service areas.
+- Customers can request pickup **Now** or schedule a future **Date & Time** slot.
+
+## Services and Complete Pricing
+
+### 1. Wash and Fold (Daily Wear)
+- **Standard:** Rs 119/kg — Turnaround: 48 hours
+- **Express (Most Popular):** Rs 150/kg — Turnaround: 24 hours
+- **Rush:** Rs 235/kg — Turnaround: 6 hours (Book before 2 PM Nepal time for same-day pickup)
+
+### 2. Other Items
+- **Down jacket / Fiber jacket:** Rs 199 per piece
+- **Blanket:** Rs 149 per kg
+- **Footwear:** Rs 299 per pair
+- **Socks:** Rs 24 per pair
+
+### 3. Dry Cleaning
+- **Coat and Pant:** Rs 499
+- **Shirt:** Rs 99
+- **Saree:** Starts from Rs 399
+- **Lehenga:** Starts from Rs 499
+
+### 4. Commercial Laundry (Hotels, Restaurants, Salons, and Businesses)
+- **Bedsheet (single):** Rs 20
+- **Duvet cover:** Rs 29
+- **Pillow cover:** Rs 19
+- **Table cover:** Rs 15
+- **Chair cover:** Rs 15
+- **Towel:** Rs 29
+- **Light curtain:** Rs 80
+- **Heavy curtain:** Rs 150
+- **Bulk Rates & Contracts:** Businesses can call +9779741787410 or message on WhatsApp (https://wa.me/9779741787410) for special bulk rates and monthly contracts.
+
+## Service Areas in Pokhara
+PinkUp provides laundry and dry cleaning pickup and delivery across selected areas of Pokhara, including:
+- Rambazaar
+- Kajipokharai
+- Nayagaun
+- Miyapatan
+- Buddha Chowk
+- Amarsing Chowk
+- Ramghat
+- SOS Village
+
+Coverage for specific locations can be checked directly via WhatsApp at https://wa.me/9779741787410.
+
+## Booking Rules (Asia/Kathmandu Timezone)
+- **Required Booking Details:** Customer name, preferred service (Standard, Express, or Rush), and pickup time.
+- **Optional Details:** Nearest landmark or address, and current GPS location link (`https://www.google.com/maps?q=LAT,LNG`).
+- **Rush Cutoff Rule:** Rush bookings (6-hour turnaround, Rs 235/kg) can only be booked before **2:00 PM Nepal time (`Asia/Kathmandu`)** for same-day pickup (`Now` or today's date). After 2:00 PM Nepal time, Rush is disabled for same-day pickup, while Rush remains available for future dates.
+- **Scheduled Pickup Time Blocks:**
+  - Morning: 7–9 AM
+  - Noon: 11 AM–1 PM
+  - Evening: 6–8 PM
+- **Same-Day Time Block Rules:** Past dates cannot be selected. For today's date (Nepal time), time blocks whose start time has already passed are unavailable. If all today's slots have passed, customers should book for tomorrow or a future date.
+- **Confirmation Policy:** Submitting the booking form opens WhatsApp with a prefilled message. Customers must send the prefilled message in WhatsApp to complete their request; PinkUp confirms requests directly on WhatsApp.
+
+## Frequently Asked Questions (FAQ)
+
+### Do you offer free pickup and delivery in Pokhara?
+Yes. PinkUp offers free pickup and delivery across our covered service areas in Pokhara.
+
+### Which areas of Pokhara do you serve?
+PinkUp serves selected areas of Pokhara including Rambazaar, Kajipokharai, Nayagaun, Miyapatan, Buddha Chowk, Amarsing Chowk, Ramghat, and SOS Village. Message us on WhatsApp at +9779741787410 to check pickup availability for your exact location.
+
+### How long does laundry take?
+Wash and fold turnaround times depend on the service chosen: Standard takes 48 hours (Rs 119/kg), Express takes 24 hours (Rs 150/kg), and Rush takes 6 hours (Rs 235/kg, when booked before 2 PM Nepal time).
+
+### How can I book a laundry pickup?
+Fill out the booking form on the PinkUp website with your name, optional nearest landmark or address, service type, and pickup time, then send the prefilled WhatsApp message to +9779741787410. You can also message PinkUp directly on WhatsApp.
+
+### What payment methods do you accept?
+Please confirm available payment methods with our team directly on WhatsApp at +9779741787410 when confirming your pickup.
+
+### What is the cutoff time for Rush laundry?
+Same-day Rush laundry (6-hour turnaround) must be booked before 2:00 PM Nepal time (Asia/Kathmandu). After 2:00 PM, you can choose Express (24 hours) for today or schedule Rush for tomorrow or a future date.
+
+### Do you offer dry cleaning for delicate garments?
+Yes. PinkUp offers dry cleaning for items including Coat and Pant (Rs 499), Shirt (Rs 99), Saree (starts from Rs 399), and Lehenga (starts from Rs 499), as well as fabric-safe care for delicate garments.
+
+### Do you provide commercial laundry services?
+Yes. PinkUp serves hotels, restaurants, salons, and other businesses with commercial laundry pricing for bedsheets, duvet covers, pillow covers, table covers, chair covers, towels, and light or heavy curtains. Call +9779741787410 or message us on WhatsApp for special bulk rates and monthly contracts.
+
+### What happens if my clothes are damaged or lost?
+If you have any concern about your garments, please contact PinkUp directly by phone or WhatsApp at +9779741787410 so our team can assist you.

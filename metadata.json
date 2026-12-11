@@ -1,0 +1,6 @@
+{
+  "name": "PinkUp — Pokhara Laundry & Dry Cleaning",
+  "description": "Free pickup and delivery laundry and dry cleaning service in Pokhara, Nepal. Standard 48h, Express 24h, and Rush 6h turnaround. Book on WhatsApp.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
