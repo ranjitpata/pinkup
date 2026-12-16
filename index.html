@@ -115,11 +115,11 @@
           "@type": "Service",
           "name": "Wash and Fold - Express (24 hours)"
         },
-        "price": "150",
+        "price": "169",
         "priceCurrency": "NPR",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "150",
+          "price": "169",
           "priceCurrency": "NPR",
           "unitText": "kg"
         }
@@ -130,11 +130,11 @@
           "@type": "Service",
           "name": "Wash and Fold - Rush (6 hours, Book before 2 PM)"
         },
-        "price": "235",
+        "price": "199",
         "priceCurrency": "NPR",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "235",
+          "price": "199",
           "priceCurrency": "NPR",
           "unitText": "kg"
         }
@@ -344,7 +344,7 @@
         "name": "How long does laundry take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Turnaround times for Wash and Fold are 48 hours for Standard (Rs 119/kg), 24 hours for Express (Rs 150/kg), and 6 hours for Rush (Rs 235/kg, when booked before 2 PM Nepal time)."
+          "text": "Turnaround times for Wash and Fold are 48 hours for Standard (Rs 119/kg), 24 hours for Express (Rs 169/kg), and 6 hours for Rush (Rs 199/kg, when booked before 2 PM Nepal time)."
         }
       },
       {
@@ -1154,6 +1154,7 @@
       color: var(--white);
     }
 
+    .tag-best-value,
     .tag-cutoff {
       background-color: var(--neon-yellow);
       color: var(--charcoal);
@@ -1997,14 +1998,14 @@
                   <span class="hero-tier-name">Express Wash &amp; Fold <span class="inline-tag tag-popular">Most Popular</span></span>
                   <span class="hero-tier-time">24 hours turnaround</span>
                 </div>
-                <span class="hero-tier-price">Rs 150/kg</span>
+                <span class="hero-tier-price">Rs 169/kg</span>
               </li>
               <li class="hero-tier-row">
                 <div>
-                  <span class="hero-tier-name">Rush Wash &amp; Fold</span>
+                  <span class="hero-tier-name">Rush Wash &amp; Fold <span class="inline-tag tag-best-value">Best Value</span></span>
                   <span class="hero-tier-time">6 hours &middot; Book before 2 PM</span>
                 </div>
-                <span class="hero-tier-price">Rs 235/kg</span>
+                <span class="hero-tier-price">Rs 199/kg</span>
               </li>
             </ul>
 
@@ -2223,23 +2224,23 @@
                 </label>
 
                 <label class="service-card is-selected" id="card-service-express">
-                  <input type="radio" name="serviceType" value="Express" data-price="Rs 150/kg" data-turnaround="24 hours" checked />
+                  <input type="radio" name="serviceType" value="Express" data-price="Rs 169/kg" data-turnaround="24 hours" checked />
                   <div class="service-card-top">
                     <span class="service-name">Express</span>
                     <span class="inline-tag tag-popular">Most Popular</span>
                   </div>
-                  <div class="service-price">Rs 150/kg</div>
+                  <div class="service-price">Rs 169/kg</div>
                   <div class="service-meta">24 hours turnaround</div>
                 </label>
 
                 <label class="service-card" id="card-service-rush">
-                  <input type="radio" name="serviceType" id="radio-service-rush" value="Rush" data-price="Rs 235/kg" data-turnaround="6 hours" />
+                  <input type="radio" name="serviceType" id="radio-service-rush" value="Rush" data-price="Rs 199/kg" data-turnaround="6 hours" />
                   <div class="service-card-top">
                     <span class="service-name">Rush</span>
-                    <span class="inline-tag tag-cutoff">Book before 2 PM</span>
+                    <span class="inline-tag tag-best-value">Best Value</span>
                   </div>
-                  <div class="service-price">Rs 235/kg</div>
-                  <div class="service-meta">6 hours turnaround</div>
+                  <div class="service-price">Rs 199/kg</div>
+                  <div class="service-meta">6 hours &middot; Book before 2 PM</div>
                 </label>
               </div>
 
@@ -2475,7 +2476,7 @@
           <details class="faq-item">
             <summary class="faq-summary">3. How long does laundry take?</summary>
             <div class="faq-answer">
-              <p>Turnaround times for Wash and Fold are 48 hours for Standard (Rs 119/kg), 24 hours for Express (Rs 150/kg), and 6 hours for Rush (Rs 235/kg, when booked before 2 PM Nepal time).</p>
+              <p>Turnaround times for Wash and Fold are 48 hours for Standard (Rs 119/kg), 24 hours for Express (Rs 169/kg), and 6 hours for Rush (Rs 199/kg, when booked before 2 PM Nepal time).</p>
             </div>
           </details>
 
@@ -2612,8 +2613,8 @@
 
       const SERVICE_INFO = {
         Standard: { price: "Rs 119/kg", rate: 119, turnaround: "48 hours" },
-        Express: { price: "Rs 150/kg", rate: 150, turnaround: "24 hours" },
-        Rush: { price: "Rs 235/kg", rate: 235, turnaround: "6 hours" }
+        Express: { price: "Rs 169/kg", rate: 169, turnaround: "24 hours" },
+        Rush: { price: "Rs 199/kg", rate: 199, turnaround: "6 hours" }
       };
 
       const TIME_BLOCKS = [
