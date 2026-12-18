@@ -22,14 +22,14 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:url" content="https://[INSERT-PRODUCTION-DOMAIN]/" />
   <meta property="og:title" content="PinkUp – Free Pickup &amp; Delivery Laundry Service in Pokhara" />
-  <meta property="og:description" content="Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express in 24 hrs, Rush in 6 hrs. Book free pickup on WhatsApp." />
+  <meta property="og:description" content="Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express next day delivery, Rush in 6 hrs. Free pickup in 3 daily time blocks." />
   <!-- PLACEHOLDER: Replace with production Open Graph social share image URL -->
   <meta property="og:image" content="https://[INSERT-PRODUCTION-DOMAIN]/og-image-placeholder.png" />
 
   <!-- Twitter Card Metadata -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PinkUp – Free Pickup &amp; Delivery Laundry Service in Pokhara" />
-  <meta name="twitter:description" content="Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express in 24 hrs, Rush in 6 hrs. Book free pickup on WhatsApp." />
+  <meta name="twitter:description" content="Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express next day delivery, Rush in 6 hrs. Free pickup in 3 daily time blocks." />
   <meta name="twitter:image" content="https://[INSERT-PRODUCTION-DOMAIN]/og-image-placeholder.png" />
 
   <!-- Official PinkUp Favicon -->
@@ -113,13 +113,13 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Wash and Fold - Express (24 hours)"
+          "name": "Wash and Fold - Express (Next day delivery)"
         },
-        "price": "169",
+        "price": "199",
         "priceCurrency": "NPR",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "169",
+          "price": "199",
           "priceCurrency": "NPR",
           "unitText": "kg"
         }
@@ -130,11 +130,11 @@
           "@type": "Service",
           "name": "Wash and Fold - Rush (6 hours, Book before 2 PM)"
         },
-        "price": "199",
+        "price": "220",
         "priceCurrency": "NPR",
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
-          "price": "199",
+          "price": "220",
           "priceCurrency": "NPR",
           "unitText": "kg"
         }
@@ -328,7 +328,7 @@
         "name": "Do you offer free pickup and delivery in Pokhara?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. PinkUp provides free pickup and delivery across our covered service areas in Pokhara."
+          "text": "Yes. PinkUp offers free pickup and delivery during our 3 daily time blocks (7–9 AM, 12–2 PM, and 5–7 PM) across our covered service areas in Pokhara. Choosing instant Now pickup applies an extra Rs 80 charge."
         }
       },
       {
@@ -344,7 +344,7 @@
         "name": "How long does laundry take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Standard (Rs 119/kg) is our regular wash, dry & fold service. Faster turnaround options are 24 hours for Express (Rs 169/kg) and 6 hours for Rush (Rs 199/kg, when booked before 2 PM Nepal time)."
+          "text": "Standard (Rs 119/kg) is our regular wash, dry & fold service. Faster options are Next day delivery for Express (Rs 199/kg) and 6 hours for Rush (Rs 220/kg, when booked before 2 PM Nepal time)."
         }
       },
       {
@@ -1229,6 +1229,16 @@
       box-shadow: 0 0 0 3px rgba(245, 0, 120, 0.16);
     }
 
+    .text-area {
+      min-height: 92px;
+      resize: vertical;
+      font-family: inherit;
+    }
+
+    .notes-row {
+      margin-bottom: 20px;
+    }
+
     /* Booking Form Section */
     .booking-section {
       background-color: var(--pale-pink);
@@ -1425,6 +1435,14 @@
       background-color: var(--hot-pink);
       border-color: var(--hot-pink);
       color: var(--white);
+    }
+
+    .pickup-toggle-sub {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-top: 2px;
+      opacity: 0.92;
     }
 
     .schedule-panel {
@@ -1942,7 +1960,7 @@
             <h1 id="hero-heading">Free Pick Up &amp; Delivery</h1>
 
             <p class="hero-sub">
-              Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express in 24 hrs, Rush in 6 hrs.
+              Fresh, clean laundry at your door in Pokhara. Regular Wash &amp; Fold, Express next day delivery, Rush in 6 hrs.
             </p>
 
             <div class="hero-ctas">
@@ -1953,7 +1971,7 @@
             <ul class="trust-grid" aria-label="Service highlights">
               <li class="trust-item">
                 <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
-                <span>Free pickup and delivery</span>
+                <span>Free scheduled pickup</span>
               </li>
               <li class="trust-item">
                 <svg class="trust-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
@@ -1996,21 +2014,21 @@
               <li class="hero-tier-row is-popular">
                 <div>
                   <span class="hero-tier-name">Express Wash &amp; Fold <span class="inline-tag tag-popular">Most Popular</span></span>
-                  <span class="hero-tier-time">24 hours turnaround</span>
+                  <span class="hero-tier-time">Next day delivery</span>
                 </div>
-                <span class="hero-tier-price">Rs 169/kg</span>
+                <span class="hero-tier-price">Rs 199/kg</span>
               </li>
               <li class="hero-tier-row">
                 <div>
                   <span class="hero-tier-name">Rush Wash &amp; Fold <span class="inline-tag tag-best-value">Best Value</span></span>
                   <span class="hero-tier-time">6 hours &middot; Book before 2 PM</span>
                 </div>
-                <span class="hero-tier-price">Rs 199/kg</span>
+                <span class="hero-tier-price">Rs 220/kg</span>
               </li>
             </ul>
 
             <p class="hero-card-note">
-              Free pickup &amp; delivery in Pokhara &middot; WhatsApp: <a href="https://wa.me/9779741787410" target="_blank" rel="noopener noreferrer"><strong>+9779741787410</strong></a>
+              Free pickup in 3 time blocks (Now: +Rs 80) &middot; WhatsApp: <a href="https://wa.me/9779741787410" target="_blank" rel="noopener noreferrer"><strong>+9779741787410</strong></a>
             </p>
           </aside>
         </div>
@@ -2022,7 +2040,7 @@
       <div class="container">
         <div class="section-header">
           <h2 id="pricing-heading">Transparent Pricing</h2>
-          <p class="section-lead">All prices are in Nepali Rupees (Rs). Pickup and delivery across our Pokhara service areas are free.</p>
+          <p class="section-lead">All prices are in Nepali Rupees (Rs). Pickup and delivery are free during our 3 daily time blocks (instant Now pickup: +Rs 80).</p>
         </div>
 
         <div class="pricing-grid">
@@ -2224,22 +2242,22 @@
                 </label>
 
                 <label class="service-card is-selected" id="card-service-express">
-                  <input type="radio" name="serviceType" value="Express" data-price="Rs 169/kg" data-turnaround="24 hours" checked />
+                  <input type="radio" name="serviceType" value="Express" data-price="Rs 199/kg" data-turnaround="Next day delivery" checked />
                   <div class="service-card-top">
                     <span class="service-name">Express</span>
                     <span class="inline-tag tag-popular">Most Popular</span>
                   </div>
-                  <div class="service-price">Rs 169/kg</div>
-                  <div class="service-meta">24 hours turnaround</div>
+                  <div class="service-price">Rs 199/kg</div>
+                  <div class="service-meta">Next day delivery</div>
                 </label>
 
                 <label class="service-card" id="card-service-rush">
-                  <input type="radio" name="serviceType" id="radio-service-rush" value="Rush" data-price="Rs 199/kg" data-turnaround="6 hours" />
+                  <input type="radio" name="serviceType" id="radio-service-rush" value="Rush" data-price="Rs 220/kg" data-turnaround="6 hours" />
                   <div class="service-card-top">
                     <span class="service-name">Rush</span>
                     <span class="inline-tag tag-best-value">Best Value</span>
                   </div>
-                  <div class="service-price">Rs 199/kg</div>
+                  <div class="service-price">Rs 220/kg</div>
                   <div class="service-meta">6 hours &middot; Book before 2 PM</div>
                 </label>
               </div>
@@ -2259,12 +2277,18 @@
               <div class="pickup-toggle-grid" role="group" aria-label="Choose pickup timing mode">
                 <button type="button" id="btn-pickup-now" class="pickup-toggle-btn is-active" aria-pressed="true">
                   Now
+                  <span class="pickup-toggle-sub">+Rs 80 extra charge</span>
                 </button>
                 <button type="button" id="btn-pickup-schedule" class="pickup-toggle-btn" aria-pressed="false">
                   Choose Date &amp; Time
+                  <span class="pickup-toggle-sub">Free pickup &amp; delivery</span>
                 </button>
               </div>
               <input type="hidden" id="pickup-mode" name="pickupMode" value="now" />
+
+              <div id="pickup-fee-banner" class="status-banner status-banner--warn" aria-live="polite">
+                Instant pickup (Now) adds an extra Rs 80 charge. Select Choose Date &amp; Time (7–9 AM, 12–2 PM, or 5–7 PM) for free pickup &amp; delivery.
+              </div>
 
               <div id="schedule-fields" class="schedule-panel" hidden>
                 <div>
@@ -2285,18 +2309,19 @@
                   <span class="field-label">
                     Select Time Block <span aria-hidden="true" style="color: var(--hot-pink);">*</span>
                   </span>
+                  <div class="service-meta" style="margin-top: 2px;">Free pickup &amp; delivery &middot; Available until 20 minutes before each block ends.</div>
                   <div class="time-blocks-grid" role="radiogroup" aria-label="Pickup time blocks">
                     <label class="time-block-card" id="block-morning">
-                      <input type="radio" name="pickupSlot" value="Morning: 8–10 AM" data-start-hour="8" />
+                      <input type="radio" name="pickupSlot" value="Morning: 7–9 AM" data-cutoff-minutes="520" />
                       <span class="time-block-title">
                         <span>Morning</span>
                         <span class="passed-label" hidden>Passed</span>
                       </span>
-                      <span class="service-meta">8–10 AM</span>
+                      <span class="service-meta">7–9 AM</span>
                     </label>
 
                     <label class="time-block-card" id="block-noon">
-                      <input type="radio" name="pickupSlot" value="Noon: 12–2 PM" data-start-hour="12" />
+                      <input type="radio" name="pickupSlot" value="Noon: 12–2 PM" data-cutoff-minutes="820" />
                       <span class="time-block-title">
                         <span>Noon</span>
                         <span class="passed-label" hidden>Passed</span>
@@ -2305,7 +2330,7 @@
                     </label>
 
                     <label class="time-block-card" id="block-evening">
-                      <input type="radio" name="pickupSlot" value="Evening: 5–7 PM" data-start-hour="17" />
+                      <input type="radio" name="pickupSlot" value="Evening: 5–7 PM" data-cutoff-minutes="1120" />
                       <span class="time-block-title">
                         <span>Evening</span>
                         <span class="passed-label" hidden>Passed</span>
@@ -2335,6 +2360,18 @@
                 <span>Share My Current Location</span>
               </button>
               <div id="location-status" class="service-meta" aria-live="polite"></div>
+            </div>
+
+            <!-- 6. Optional Notes -->
+            <div class="notes-row">
+              <label for="customer-notes" class="field-label">Notes (Optional)</label>
+              <textarea
+                id="customer-notes"
+                name="customerNotes"
+                rows="3"
+                class="text-input text-area"
+                placeholder="e.g., Call on arrival, delicate garment instructions, or gate directions"
+              ></textarea>
             </div>
 
             <div id="form-error-summary" class="status-banner status-banner--error" hidden role="alert"></div>
@@ -2420,7 +2457,7 @@
               <svg class="benefit-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
               <span>On-Time Delivery</span>
             </h3>
-            <p>Pick the pace you need: Regular Standard, 24-hour Express, or 6-hour Rush.</p>
+            <p>Pick the pace you need: Regular Standard, Next day Express, or 6-hour Rush.</p>
           </article>
 
           <article class="benefit-card">
@@ -2462,7 +2499,7 @@
           <details class="faq-item">
             <summary class="faq-summary">1. Do you offer free pickup and delivery in Pokhara?</summary>
             <div class="faq-answer">
-              <p>Yes. PinkUp provides free pickup and delivery across our covered service areas in Pokhara.</p>
+              <p>Yes. PinkUp offers free pickup and delivery during our 3 daily time blocks (7–9 AM, 12–2 PM, and 5–7 PM) across our covered service areas in Pokhara. If you choose instant "Now" pickup, an extra charge of Rs 80 applies.</p>
             </div>
           </details>
 
@@ -2476,7 +2513,7 @@
           <details class="faq-item">
             <summary class="faq-summary">3. How long does laundry take?</summary>
             <div class="faq-answer">
-              <p>Standard (Rs 119/kg) is our regular wash, dry &amp; fold service. Faster turnaround options are 24 hours for Express (Rs 169/kg) and 6 hours for Rush (Rs 199/kg, when booked before 2 PM Nepal time).</p>
+              <p>Standard (Rs 119/kg) is our regular wash, dry &amp; fold service. Faster options are Next day delivery for Express (Rs 199/kg) and 6 hours for Rush (Rs 220/kg, when booked before 2 PM Nepal time).</p>
             </div>
           </details>
 
@@ -2613,14 +2650,14 @@
 
       const SERVICE_INFO = {
         Standard: { price: "Rs 119/kg", rate: 119, turnaround: "Regular wash, dry & fold" },
-        Express: { price: "Rs 169/kg", rate: 169, turnaround: "24 hours" },
-        Rush: { price: "Rs 199/kg", rate: 199, turnaround: "6 hours" }
+        Express: { price: "Rs 199/kg", rate: 199, turnaround: "Next day delivery" },
+        Rush: { price: "Rs 220/kg", rate: 220, turnaround: "6 hours" }
       };
 
       const TIME_BLOCKS = [
-        { elementId: "block-morning", value: "Morning: 8–10 AM", startMinutes: 8 * 60 },
-        { elementId: "block-noon", value: "Noon: 12–2 PM", startMinutes: 12 * 60 },
-        { elementId: "block-evening", value: "Evening: 5–7 PM", startMinutes: 17 * 60 }
+        { elementId: "block-morning", value: "Morning: 7–9 AM", cutoffMinutes: 8 * 60 + 40 },
+        { elementId: "block-noon", value: "Noon: 12–2 PM", cutoffMinutes: 13 * 60 + 40 },
+        { elementId: "block-evening", value: "Evening: 5–7 PM", cutoffMinutes: 18 * 60 + 40 }
       ];
 
       let capturedLocationUrl = "";
@@ -2782,7 +2819,7 @@
           const radio = card.querySelector('input[name="pickupSlot"]');
           const passedBadge = card.querySelector(".passed-label");
 
-          const blockPassed = isPastDate || (isToday && nepalNow.totalMinutes >= block.startMinutes);
+          const blockPassed = isPastDate || (isToday && nepalNow.totalMinutes >= block.cutoffMinutes);
           if (blockPassed) {
             radio.disabled = true;
             if (radio.checked) {
@@ -2814,6 +2851,7 @@
         const btnSchedule = document.getElementById("btn-pickup-schedule");
         const schedulePanel = document.getElementById("schedule-fields");
         const dateInput = document.getElementById("pickup-date");
+        const pickupFeeBanner = document.getElementById("pickup-fee-banner");
 
         pickupModeInput.value = mode;
         dateInput.min = nepalNow.isoDate;
@@ -2825,10 +2863,12 @@
           btnSchedule.setAttribute("aria-pressed", "true");
           schedulePanel.hidden = false;
           dateInput.required = true;
+          pickupFeeBanner.className = "status-banner status-banner--info";
+          pickupFeeBanner.textContent = "Pickup and delivery are FREE during the 3 scheduled time blocks (7–9 AM, 12–2 PM, and 5–7 PM).";
 
           if (!dateInput.value || dateInput.value < nepalNow.isoDate) {
             // Default to today's Nepal date, or tomorrow if all today's slots already passed
-            const allTodayPassed = nepalNow.totalMinutes >= TIME_BLOCKS[TIME_BLOCKS.length - 1].startMinutes;
+            const allTodayPassed = nepalNow.totalMinutes >= TIME_BLOCKS[TIME_BLOCKS.length - 1].cutoffMinutes;
             dateInput.value = allTodayPassed ? addDaysToIsoDate(nepalNow.isoDate, 1) : nepalNow.isoDate;
           }
         } else {
@@ -2838,6 +2878,8 @@
           btnSchedule.setAttribute("aria-pressed", "false");
           schedulePanel.hidden = true;
           dateInput.required = false;
+          pickupFeeBanner.className = "status-banner status-banner--warn";
+          pickupFeeBanner.textContent = "Instant pickup (Now) adds an extra Rs 80 charge. Select Choose Date & Time (7–9 AM, 12–2 PM, or 5–7 PM) for free pickup & delivery.";
           document.getElementById("error-date").textContent = "";
           document.getElementById("error-slot").textContent = "";
         }
@@ -2905,6 +2947,7 @@
         const nepalNow = getNepalNowParts();
         const nameInput = document.getElementById("customer-name");
         const addressInput = document.getElementById("customer-address");
+        const notesInput = document.getElementById("customer-notes");
         const pickupMode = document.getElementById("pickup-mode").value;
         const dateInput = document.getElementById("pickup-date");
         const selectedServiceInput = document.querySelector('input[name="serviceType"]:checked');
@@ -2913,6 +2956,7 @@
         const errors = [];
         const customerName = nameInput.value.trim();
         const customerAddress = addressInput.value.trim();
+        const customerNotes = notesInput ? notesInput.value.trim() : "";
 
         if (!customerName) {
           const msg = "Please enter your name.";
@@ -2956,9 +3000,9 @@
             document.getElementById("error-slot").textContent = msg;
             errors.push(msg);
           } else if (pickedDate === nepalNow.isoDate) {
-            const startHour = Number(selectedSlotInput.getAttribute("data-start-hour"));
-            if (nepalNow.totalMinutes >= startHour * 60) {
-              const msg = "That time block has already passed. Please choose an upcoming time block or tomorrow.";
+            const cutoffMinutes = Number(selectedSlotInput.getAttribute("data-cutoff-minutes"));
+            if (nepalNow.totalMinutes >= cutoffMinutes) {
+              const msg = "This pickup time block closes 20 minutes before it ends. Please choose an upcoming time block or tomorrow.";
               document.getElementById("error-slot").textContent = msg;
               errors.push(msg);
             }
@@ -2978,6 +3022,9 @@
 
         const serviceName = selectedServiceInput.value;
         const meta = SERVICE_INFO[serviceName];
+        const pickupCharge = pickupMode === "now"
+          ? "Rs 80 (Instant Now pickup)"
+          : "Free (Scheduled time block)";
 
         return {
           valid: true,
@@ -2988,6 +3035,8 @@
             price: meta.price,
             turnaround: meta.turnaround,
             pickup: pickupSummary,
+            pickupCharge,
+            notes: customerNotes,
             locationUrl: capturedLocationUrl
           }
         };
@@ -3004,8 +3053,13 @@
           `Service: ${booking.service}`,
           `Price: ${booking.price}`,
           `Turnaround: ${booking.turnaround}`,
-          `Pickup: ${booking.pickup}`
+          `Pickup: ${booking.pickup}`,
+          `Pickup Charge: ${booking.pickupCharge}`
         ];
+
+        if (booking.notes) {
+          lines.push(`Notes: ${booking.notes}`);
+        }
 
         if (booking.locationUrl) {
           lines.push(`Location: ${booking.locationUrl}`);
