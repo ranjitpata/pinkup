@@ -27,7 +27,7 @@
 ### 1. Wash and Fold (Daily Wear)
 - **Standard:** Rs 119/kg — Regular wash, dry & fold
 - **Express (Most Popular):** Rs 199/kg — Next day delivery
-- **Rush (Best Value):** Rs 220/kg — Turnaround: 6 hours (Book before 2 PM Nepal time for same-day pickup)
+- **Rush (Best Value):** Rs 220/kg — Turnaround: 6 hours (Pickup must be before 2 PM Nepal time on any date)
 
 ### 2. Other Items
 - **Down jacket / Fiber jacket:** Rs 199 per piece
@@ -68,7 +68,7 @@ Coverage for specific locations can be checked directly via WhatsApp at https://
 ## Booking Rules (Asia/Kathmandu Timezone)
 - **Required Booking Details:** Customer name, preferred service (Standard, Express, or Rush), and pickup time.
 - **Optional Details:** Nearest landmark or address, optional pickup notes, and current GPS location link (`https://www.google.com/maps?q=LAT,LNG`).
-- **Rush Cutoff Rule:** Rush bookings (6-hour turnaround, Rs 220/kg) can only be booked before **2:00 PM Nepal time (`Asia/Kathmandu`)** for same-day pickup (`Now` or today's date). After 2:00 PM Nepal time, Rush is disabled for same-day pickup, while Rush remains available for future dates.
+- **Rush Cutoff Rule:** For the Rush plan (6-hour turnaround, Rs 220/kg), pickup time must always be before **2:00 PM Nepal time (`Asia/Kathmandu`)** regardless of the date selected. On any scheduled date, only **Morning (7–9 AM)** and **Noon (12–2 PM)** blocks are available for Rush (Evening 5–7 PM is unavailable for Rush), and instant `Now` pickup for Rush is only available before 2:00 PM.
 - **Pickup Charge Policy:** Pickup and delivery are free during the 3 scheduled time blocks (`7–9 AM`, `12–2 PM`, `5–7 PM`). Instant `Now` pickup adds an extra charge of **Rs 80**.
 - **Scheduled Pickup Time Blocks:**
   - Morning: 7–9 AM
@@ -86,7 +86,7 @@ Yes. PinkUp offers free pickup and delivery during our 3 daily time blocks (7–
 PinkUp serves selected areas of Pokhara including Rambazaar, Kajipokharai, Nayagaun, Miyapatan, Buddha Chowk, Amarsing Chowk, Ramghat, and SOS Village. Message us on WhatsApp at +9779741787410 to check pickup availability for your exact location.
 
 ### How long does laundry take?
-Wash and fold options include Standard (Rs 119/kg, regular wash, dry & fold), Express with next day delivery (Rs 199/kg), and Rush with 6-hour turnaround (Rs 220/kg, when booked before 2 PM Nepal time).
+Wash and fold options include Standard (Rs 119/kg, regular wash, dry & fold), Express with next day delivery (Rs 199/kg), and Rush with 6-hour turnaround (Rs 220/kg, pickup before 2 PM Nepal time on any date).
 
 ### How can I book a laundry pickup?
 Fill out the booking form on the PinkUp website with your name, optional nearest landmark or address, service type, and pickup time, then send the prefilled WhatsApp message to +9779741787410. You can also message PinkUp directly on WhatsApp.
@@ -95,7 +95,7 @@ Fill out the booking form on the PinkUp website with your name, optional nearest
 Please confirm available payment methods with our team directly on WhatsApp at +9779741787410 when confirming your pickup.
 
 ### What is the cutoff time for Rush laundry?
-Same-day Rush laundry (6-hour turnaround) must be booked before 2:00 PM Nepal time (Asia/Kathmandu). After 2:00 PM, you can choose Express (Next day delivery) for today or schedule Rush for tomorrow or a future date.
+For the Rush plan (6-hour turnaround), pickup time must always be before 2:00 PM Nepal time (Asia/Kathmandu), regardless of the date selected. Only Morning (7–9 AM) and Noon (12–2 PM) blocks are available for Rush on any scheduled date, and instant Now pickup is only available before 2:00 PM.
 
 ### Do you offer dry cleaning for delicate garments?
 Yes. PinkUp offers dry cleaning for items including Coat and Pant (Rs 499), Shirt (Rs 99), Saree (starts from Rs 399), and Lehenga (starts from Rs 499), as well as fabric-safe care for delicate garments.
